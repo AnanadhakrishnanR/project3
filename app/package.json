@@ -1,0 +1,14 @@
+{
+  "name": "project3-app",
+  "version": "1.0.0",
+  "description": "Notes API using PostgreSQL and Redis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.16.0",
+    "redis": "^4.7.0"
+  }
+}
